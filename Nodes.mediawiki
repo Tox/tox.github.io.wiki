@@ -218,5 +218,3 @@ In order to facilitate quick connections with other people using Tox, and to mak
 |CA
 |UP
 |}<b>
-
-* For most cli clients, you can connect to these public nodes with: <code>/connect IPv4 PORT ID</code> or <code>/connect IPv6 PORT ID</code>
